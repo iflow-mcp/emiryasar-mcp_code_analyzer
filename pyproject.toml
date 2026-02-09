@@ -1,5 +1,5 @@
 [project]
-name = "mcp-code-analyzer"
+name = "iflow-mcp_emiryasar-mcp-code-analyzer"
 version = "0.1.0"
 description = "A code analysis tool using Model Context Protocol"
 readme = "README.md"

@@ -1,6 +1,6 @@
 import json
 import os
-from idlelib.iomenu import encoding
+# from idlelib.iomenu import encoding  # Commented out to avoid tkinter dependency
 from pathlib import Path
 from typing import Dict, Any, Optional, List, Set, Union, Tuple
 from datetime import datetime
